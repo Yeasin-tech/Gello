@@ -1,0 +1,6 @@
+{
+  "name": "Mass Email Sender",
+  "description": "Unlimited auto-massage/email sender that lets you bulk send emails to up to 100 recipients at once using your own SMTP credentials.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
